@@ -1,3 +1,11 @@
+# TokenSwap
+
+This React interface uses ethers to swap Token A and USDC in either direction. [App.js](src/App.js) contains the balance display, token approvals and swap calls.
+
+For a token with six decimals, typing `1.25` means 1,250,000 base units. The interface reads `decimals()` from the input token and uses `parseUnits` before approval and swap. The balance display uses `formatUnits` to reverse that conversion.
+
+Dhruvang Choudhari’s project notes · [How TokenSwap handles decimals](https://www.dhruvang.me/story#token-swap)
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
