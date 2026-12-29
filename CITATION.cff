@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it and include the commit you used.
+type: software
+title: TokenSwap
+authors:
+- family-names: Choudhari
+  given-names: Dhruvang
+  orcid: https://orcid.org/0009-0001-6069-9410
+  website: https://www.dhruvang.me/
+abstract: A React interface for reading token decimals, approving transfers and swapping Token A and USDC.
+repository-code: https://github.com/0xDhruvang/TokenSwap
+url: https://www.dhruvang.me/story#token-swap
